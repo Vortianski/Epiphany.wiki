@@ -1,0 +1,16 @@
+Welcome to the Epiphany wiki!
+
+# Epiphany
+> An epiphany is a sudden realization - a moment when something hidden becomes clear.
+If you are a designer of a progression-based mod or modpack, you have come to the right place. 
+
+With Epiphany you are able to:
+1. Using Data Packs or the Epiphany API, you can control when certain blocks and items become visible or recognizable to the player
+2. More features are planned - see Planned Features for upcoming additions
+
+# Limitations
+### Blocks 
+Disguised blocks retain the original properties of the block they mimic. This means you cannot realistically disguise something like an anvil as a door. For the best results, choose blocks with similar properties. For example, disguising a custom ore as existing ores or stone works well because they share similar characteristics and properties.
+
+### Items 
+Items also retain their original properties. While they can be visually disguised, some behaviors may not perfectly match the item they appear as. For example, if you disguise your item as a firework rocket, it may not fly as high as a normal craftable rocket.
