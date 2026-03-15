@@ -1,5 +1,5 @@
 # Registering a Hidden Block or Item
-If you are developing a mod that integrates with Epiphany, you can register cloaked blocks and items using Data Packs or the Epiphany API. When using the API, you have access to additional configuration options for your blocks and items. Registering an epiphany does not require modifying your block or item classes.
+If you are developing a mod that integrates with Epiphany, you can register cloaked blocks and items using [DataPacks](https://github.com/Vortianski/Epiphany/wiki/DataPacks-%7C-Hidden-Items) or the Epiphany API. When using the API, you have access to additional configuration options for your blocks and items. Registering an epiphany does not require modifying your block or item classes.
 
 ## Registering Block Epiphany
 Block epiphanies must be registered during your mod's initialization. This can be done in your main mod class or in a dedicated registry class.
