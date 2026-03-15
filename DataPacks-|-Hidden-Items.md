@@ -1,5 +1,5 @@
 # Registering a Hidden Block or Item using Data Packs
-If you want to add item cloaking to your mod using Data Packs, the process is much simpler than using the API. However, it does come with some limitations. In certain situations, the default item cloak settings provided by Data Packs may not be sufficient, meaning you might still need to rely on the API for more advanced control. 
+If you want to add item cloaking to your mod using Data Packs, the process is much simpler than using the [API](https://github.com/Vortianski/Epiphany/wiki/Epiphany-API-%7C-Hidden-Items). However, it does come with some limitations. In certain situations, the default item cloak settings provided by Data Packs may not be sufficient, meaning you might still need to rely on the API for more advanced control. 
 
 # Registering Block Epiphany
 Location: `data/<modid>/block_cloaks/fileName.json`
