@@ -2,6 +2,7 @@ Welcome to the Epiphany wiki!
 
 # Epiphany
 > An epiphany is a sudden realization - a moment when something hidden becomes clear.
+
 If you are a designer of a progression-based mod or modpack, you have come to the right place. 
 
 With Epiphany you are able to:
