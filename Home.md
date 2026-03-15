@@ -6,7 +6,7 @@ Welcome to the Epiphany wiki!
 If you are a designer of a progression-based mod or modpack, you have come to the right place. 
 
 With Epiphany you are able to:
-1. Using Data Packs or the Epiphany API, you can control when certain blocks and items become visible or recognizable to the player
+1. Using [DataPacks](https://github.com/Vortianski/Epiphany/wiki/DataPacks-%7C-Hidden-Items) or the [Epiphany API](https://github.com/Vortianski/Epiphany/wiki/Epiphany-API-%7C-Hidden-Items), you can control when certain blocks and items become visible or recognizable to the player
 2. More features are planned - see Planned Features for upcoming additions
 
 # Limitations
