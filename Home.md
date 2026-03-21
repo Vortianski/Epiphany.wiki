@@ -7,7 +7,8 @@ If you are a designer of a progression-based mod or modpack, you have come to th
 
 With Epiphany you are able to:
 1. Using [DataPacks](https://github.com/Vortianski/Epiphany/wiki/DataPacks-%7C-Hidden-Items) or the [Epiphany API](https://github.com/Vortianski/Epiphany/wiki/Epiphany-API-%7C-Hidden-Items), you can control when certain blocks and items become visible or recognizable to the player
-2. More features are planned - see Planned Features for upcoming additions
+2. Using [DataPacks](https://github.com/Vortianski/Epiphany/wiki/DataPacks-%7C-Rarities) or the [Epiphany Api](https://github.com/Vortianski/Epiphany/wiki/Epiphany-API-%7C-Rarities), you can register custom rarities with dozen of parameters to modify their rendering, name parsing and other stuff. These rarities are fully compatible with cloaking feature, so if your item is cloaked under item with custom rarity it will adopt it's features until revealed
+3. More features are planned - see Planned Features for upcoming additions
 
 # Limitations
 ### Blocks 
