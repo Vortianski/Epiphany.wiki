@@ -8,6 +8,8 @@ Rarity itself consists of 5 parameters:
 4. RarityTooltipProvider - this is used to provide tooltip part of rarity
 5. GroundRenderer - this is used to render custom effects when item is on the ground (rendered with ground display context)
 
+**All of them are optional so you can use only those parameters that you need.**
+
 ## How to link custom rarity to your Item
 Location: `data/<modid>/rarities/fileName.json`. <br>
 Example file:
