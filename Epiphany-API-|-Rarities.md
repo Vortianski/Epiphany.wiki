@@ -8,7 +8,7 @@ Rarity itself consists of 5 parameters:
 4. RarityTooltipProvider - this is used to provide tooltip part of rarity
 5. GroundRenderer - this is used to render custom effects when item is on the ground (rendered with ground display context)
 
-All of them are optional so you can use only those parameters that you need. All of these classes are client side so you can only access client-side variables here.
+**All of them are optional so you can use only those parameters that you need. All of these classes are client side so you can only access client-side variables here.**
 
 ## How to link custom rarity to your Item
 You can make a static variable with your rarity and use it multiple times, or make a new one every time. There are 2 ways to build one:
